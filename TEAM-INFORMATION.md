@@ -1,2 +1,3 @@
 Welcome to the Repo_13 wiki!
-# hi
+# Team 13
+## Participants
