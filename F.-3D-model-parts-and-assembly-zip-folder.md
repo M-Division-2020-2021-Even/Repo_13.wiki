@@ -1,1 +1,1 @@
-Click here to download the zip file :
+Click here to download the zip file : [3D parts.zip](https://github.com/M-Division-2020-2021-Even/Repo_13/files/6918486/3D.parts.zip)
